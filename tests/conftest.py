@@ -1,0 +1,12 @@
+# Fix for Python imports in tests
+import sys
+import os
+
+# Add project root to Python path for all tests
+project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, project_root)
+
+# Configure pytest
+def pytest_configure():
+    """Global pytest configuration"""
+    pass

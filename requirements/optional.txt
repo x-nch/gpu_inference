@@ -1,0 +1,4 @@
+# Development and optional dependencies
+# torch>=1.9.0          # Will add in Phase 1 for GPU support
+# llama-cpp-python>=0.2.0  # Will add in Phase 1 for GGUF support
+# numpy>=1.19.0          # Will add as needed
